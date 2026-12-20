@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBJECTS</title>
+</head>
+<body>
+
+
+
+    <!-- <p id="info"></p>
+
+const person={
+    firstname:"munyabuhoro",
+    lastname:"fred",
+    age:20,
+    fullname: function(){
+    return (this.firstname + " " +this.lastname).toUpperCase();
+}   
+};
+person.age=19;
+person.goal="score 90";
+delete person.lastname;
+
+let answer=("age" in person);
+
+alert(person.fullname() +" is "+person.age+"years old"+" " +"he haa agooal to"+person.goal);
+
+alert(answer);
+
+const me={
+
+    myname:"fred",
+    myage:"20",
+
+    mybrothers:{
+        br1:"kayiranga",
+        br2:"god"
+    }
+}
+alert(me.mybrothers.br2);
+
+
+const perso={
+    names:"rembo god",
+    id:200,
+    getid:function(){
+        return this.id
+    }
+}
+alert(perso.getid());
+
+
+const obj={
+    name:"john",
+    city:"newyork"
+}
+let x=obj;
+alert(obj);
+
+
+
+
+
+const student={
+    name:"fred",
+    age:29,
+    trade:"software",
+    school:"cbg2"
+}
+document.getElementById("info").innerHTML="name:"+ student.name +"<hr> "+"age:"+student.age+"<hr> "+"trade:"+student.trade+"<hr> " +"school:"+student.school;
+
+
+
+
+
+
+class Student {
+
+    constructor(name, age, course) {
+        this.name = name;
+        this.age = age;
+        this.course = course;
+    }
+}
+
+// Create three student objects
+const student1 = new Student("John", 20, "Computer Science");
+const student2 = new Student("Mary", 22, "Information Technology");
+const student3 = new Student("Peter", 21, "Software Engineering");
+
+// Display information
+console.log(student1);
+console.log(student2);
+console.log(student3); -->
+
+
+<script>
+
+//  __________________________________objects______________________
+
+// const students={
+
+//     name:"fred",
+//     age:22
+
+// }
+// console.log("name:" + students.name)
+// console.log(students.age)
+
+
+// _____________________________________________classes___________________________________________
+/*class students{
+constructor(name,age,trade){
+
+    this.name=name,
+    this.age=age,
+    this.trade=trade
+}
+
+introduce(){
+    console.log("my name is:"+ this.name +"iam:"+ this.age)
+}
+
+}
+
+
+
+const student1=new students("fred",20,"sod");
+const student2=new students("sam",19,"net");
+
+console.log(student1) 
+console.log(student2)
+console.log((student2.introduce()))*/
+
+
+// ________________________________studentsesults______________________________
+
+
+// class studentresults{
+
+//     constructor(math,phy,eng){
+//         this.math=math,
+//         this.phy=phy,
+//         this.eng=eng
+//     }
+//    calculateaverag() {
+//         return(
+//             this.math + this.phy +this.eng 
+//  )/3
+        
+//     }
+// }
+// const marks=new studentresults(70,70,90);
+// console.log((marks.calculateaverag()))
+
+
+
+// -----------------------------------------------------------inheritance----------------------------------------------------
+
+
+/*class students{
+    constructor(name,age){
+        this.name=name,
+        this.age=age
+    }
+    introduce(){
+        console.log("i:"+this.name)
+    }
+}
+
+class person extends students{
+    constructor(name,age,trade){
+        super(name,age)
+        this.trade=trade
+    }
+}
+
+const person1=new person("freddy",16,"mce")
+
+console.log(person1)*/
+
+
+
+
+
+function add(x,y){
+    document.write(x+y);
+
+}
+
+
+
+
+
+
+
+
+  
+
+
+</script>
+<input type="button" onclick="add(3,4)" value="get sum">
+<button onclick="window.print()">print</button>
+
+</body>
+</html>
